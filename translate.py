@@ -3,7 +3,7 @@ import re
 
 # Local LLM Configuration
 # http://100.1001.100/completions(example local environment)
-API_URL = "http://10.71.98.127:1234/v1/completions"
+API_URL = "(example Url)"
 MODEL = "translategemma-27b-it"
 
 def translate_batch(csv_lines_list, target_language):
